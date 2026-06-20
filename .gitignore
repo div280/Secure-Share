@@ -19,3 +19,10 @@ node_modules/
 .venv/
 *.key
 *.pem
+
+
+google-services.json
+build/
+.gradle/
+*.keystore
+local.properties
