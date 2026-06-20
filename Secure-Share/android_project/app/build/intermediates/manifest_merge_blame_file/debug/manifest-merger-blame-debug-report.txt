@@ -1,0 +1,411 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.SecureShare"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:25:5-67
+11-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:25:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:26:5-79
+12-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:26:22-76
+13    <uses-permission android:name="android.permission.WAKE_LOCK" />
+13-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:25:5-68
+13-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:25:22-65
+14    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+14-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:26:5-110
+14-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:26:22-107
+15    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+15-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:25:5-79
+15-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:25:22-76
+16    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+16-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:26:5-88
+16-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:26:22-85
+17    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+17-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:27:5-82
+17-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:27:22-79
+18    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+18-->[com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a1d8654b87c4f4b8b06e7433c082d509\transformed\recaptcha-18.4.0\AndroidManifest.xml:9:5-98
+18-->[com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a1d8654b87c4f4b8b06e7433c082d509\transformed\recaptcha-18.4.0\AndroidManifest.xml:9:22-95
+19
+20    <permission
+20-->[androidx.core:core:1.12.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9b1585f7562f4a0e50da79ed6f4d2e2c\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+21        android:name="com.SecureShare.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.12.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9b1585f7562f4a0e50da79ed6f4d2e2c\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.12.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9b1585f7562f4a0e50da79ed6f4d2e2c\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.SecureShare.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.12.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9b1585f7562f4a0e50da79ed6f4d2e2c\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.12.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9b1585f7562f4a0e50da79ed6f4d2e2c\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:5:5-19:19
+27        android:allowBackup="true"
+27-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:6:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.12.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9b1585f7562f4a0e50da79ed6f4d2e2c\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="false"
+31        android:icon="@mipmap/ic_launcher"
+31-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:7:9-43
+32        android:label="@string/app_name"
+32-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:8:9-41
+33        android:roundIcon="@mipmap/ic_launcher_round"
+33-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:9:9-54
+34        android:supportsRtl="true"
+34-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:10:9-35
+35        android:testOnly="true"
+36        android:theme="@style/Theme.SecureShare" >
+36-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:11:9-49
+37        <activity
+37-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:12:9-18:20
+38            android:name="com.SecureShare.MainActivity"
+38-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:12:19-47
+39            android:exported="true" >
+39-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:12:48-71
+40            <intent-filter>
+40-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:13:13-17:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:14:17-69
+41-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:14:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:16:17-77
+43-->C:\Users\divya\Downloads\Secure-Share\Secure-Share\android_project\app\src\main\AndroidManifest.xml:16:27-74
+44            </intent-filter>
+45        </activity>
+46
+47        <service
+47-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\bf8ce9b2a31337b580074709fa2a1652\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:8:9-14:19
+48            android:name="com.google.firebase.components.ComponentDiscoveryService"
+48-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\bf8ce9b2a31337b580074709fa2a1652\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:9:13-84
+49            android:directBootAware="true"
+49-->[com.google.firebase:firebase-common:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\cc5242f7054c17aeccc6e0f5f43eb029\transformed\firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+50            android:exported="false" >
+50-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\bf8ce9b2a31337b580074709fa2a1652\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:10:13-37
+51            <meta-data
+51-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\bf8ce9b2a31337b580074709fa2a1652\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:11:13-13:85
+52                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+52-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\bf8ce9b2a31337b580074709fa2a1652\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:12:17-119
+53                android:value="com.google.firebase.components.ComponentRegistrar" />
+53-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\bf8ce9b2a31337b580074709fa2a1652\transformed\firebase-auth-ktx-23.0.0\AndroidManifest.xml:13:17-82
+54            <meta-data
+54-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:69:13-71:85
+55                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+55-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:70:17-109
+56                android:value="com.google.firebase.components.ComponentRegistrar" />
+56-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:71:17-82
+57            <meta-data
+57-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:37:13-39:85
+58                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+58-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:38:17-139
+59                android:value="com.google.firebase.components.ComponentRegistrar" />
+59-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:39:17-82
+60            <meta-data
+60-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a1f7dadf95044ee34d6ad91479a960de\transformed\firebase-installations-18.0.0\AndroidManifest.xml:15:13-17:85
+61                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+61-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a1f7dadf95044ee34d6ad91479a960de\transformed\firebase-installations-18.0.0\AndroidManifest.xml:16:17-130
+62                android:value="com.google.firebase.components.ComponentRegistrar" />
+62-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a1f7dadf95044ee34d6ad91479a960de\transformed\firebase-installations-18.0.0\AndroidManifest.xml:17:17-82
+63            <meta-data
+63-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a1f7dadf95044ee34d6ad91479a960de\transformed\firebase-installations-18.0.0\AndroidManifest.xml:18:13-20:85
+64                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+64-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a1f7dadf95044ee34d6ad91479a960de\transformed\firebase-installations-18.0.0\AndroidManifest.xml:19:17-127
+65                android:value="com.google.firebase.components.ComponentRegistrar" />
+65-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a1f7dadf95044ee34d6ad91479a960de\transformed\firebase-installations-18.0.0\AndroidManifest.xml:20:17-82
+66            <meta-data
+66-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\055a110f4d9c9597ebbb57146567c04d\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+67                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+67-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\055a110f4d9c9597ebbb57146567c04d\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+68                android:value="com.google.firebase.components.ComponentRegistrar" />
+68-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\055a110f4d9c9597ebbb57146567c04d\transformed\firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+69            <meta-data
+69-->[com.google.firebase:firebase-common:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\cc5242f7054c17aeccc6e0f5f43eb029\transformed\firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+70                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+70-->[com.google.firebase:firebase-common:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\cc5242f7054c17aeccc6e0f5f43eb029\transformed\firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+71                android:value="com.google.firebase.components.ComponentRegistrar" />
+71-->[com.google.firebase:firebase-common:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\cc5242f7054c17aeccc6e0f5f43eb029\transformed\firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+72        </service>
+73
+74        <activity
+74-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:29:9-46:20
+75            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+75-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:30:13-80
+76            android:excludeFromRecents="true"
+76-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:31:13-46
+77            android:exported="true"
+77-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:32:13-36
+78            android:launchMode="singleTask"
+78-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:33:13-44
+79            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+79-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:34:13-72
+80            <intent-filter>
+80-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:35:13-45:29
+81                <action android:name="android.intent.action.VIEW" />
+81-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+81-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+82
+83                <category android:name="android.intent.category.DEFAULT" />
+83-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+83-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+84                <category android:name="android.intent.category.BROWSABLE" />
+84-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+84-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+85
+86                <data
+86-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+87                    android:host="firebase.auth"
+87-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+88                    android:path="/"
+88-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+89                    android:scheme="genericidp" />
+89-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+90            </intent-filter>
+91        </activity>
+92        <activity
+92-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:47:9-64:20
+93            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+93-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:48:13-79
+94            android:excludeFromRecents="true"
+94-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:49:13-46
+95            android:exported="true"
+95-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:50:13-36
+96            android:launchMode="singleTask"
+96-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:51:13-44
+97            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+97-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:52:13-72
+98            <intent-filter>
+98-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:53:13-63:29
+99                <action android:name="android.intent.action.VIEW" />
+99-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+99-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+100
+101                <category android:name="android.intent.category.DEFAULT" />
+101-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+101-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+102                <category android:name="android.intent.category.BROWSABLE" />
+102-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+102-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+103
+104                <data
+104-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+105                    android:host="firebase.auth"
+105-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+106                    android:path="/"
+106-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+107                    android:scheme="recaptcha" />
+107-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\41147d3b7bdda39aabe6008d4eee7a2e\transformed\firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+108            </intent-filter>
+109        </activity>
+110
+111        <receiver
+111-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:29:9-33:20
+112            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+112-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:30:13-85
+113            android:enabled="true"
+113-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:31:13-35
+114            android:exported="false" >
+114-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:32:13-37
+115        </receiver>
+116
+117        <service
+117-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:35:9-38:40
+118            android:name="com.google.android.gms.measurement.AppMeasurementService"
+118-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:36:13-84
+119            android:enabled="true"
+119-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:37:13-35
+120            android:exported="false" />
+120-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:38:13-37
+121        <service
+121-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:39:9-43:72
+122            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+122-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:40:13-87
+123            android:enabled="true"
+123-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:41:13-35
+124            android:exported="false"
+124-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:42:13-37
+125            android:permission="android.permission.BIND_JOB_SERVICE" />
+125-->[com.google.android.gms:play-services-measurement:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\61309a4a938624b277cf8b6be3140d23\transformed\play-services-measurement-22.0.1\AndroidManifest.xml:43:13-69
+126
+127        <property
+127-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:30:9-32:61
+128            android:name="android.adservices.AD_SERVICES_CONFIG"
+128-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:31:13-65
+129            android:resource="@xml/ga_ad_services_config" />
+129-->[com.google.android.gms:play-services-measurement-api:22.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\a5e1e0ae6f40681f89375b788e21dad8\transformed\play-services-measurement-api-22.0.1\AndroidManifest.xml:32:13-58
+130
+131        <provider
+131-->[com.google.firebase:firebase-common:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\cc5242f7054c17aeccc6e0f5f43eb029\transformed\firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+132            android:name="com.google.firebase.provider.FirebaseInitProvider"
+132-->[com.google.firebase:firebase-common:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\cc5242f7054c17aeccc6e0f5f43eb029\transformed\firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+133            android:authorities="com.SecureShare.firebaseinitprovider"
+133-->[com.google.firebase:firebase-common:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\cc5242f7054c17aeccc6e0f5f43eb029\transformed\firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+134            android:directBootAware="true"
+134-->[com.google.firebase:firebase-common:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\cc5242f7054c17aeccc6e0f5f43eb029\transformed\firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+135            android:exported="false"
+135-->[com.google.firebase:firebase-common:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\cc5242f7054c17aeccc6e0f5f43eb029\transformed\firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+136            android:initOrder="100" />
+136-->[com.google.firebase:firebase-common:21.0.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\cc5242f7054c17aeccc6e0f5f43eb029\transformed\firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+137
+138        <service
+138-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+139            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+139-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+140            android:enabled="true"
+140-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+141            android:exported="false" >
+141-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+142            <meta-data
+142-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+143                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+143-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+144                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+144-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+145        </service>
+146
+147        <activity
+147-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+148            android:name="androidx.credentials.playservices.HiddenActivity"
+148-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+149            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+149-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+150            android:enabled="true"
+150-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+151            android:exported="false"
+151-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+152            android:fitsSystemWindows="true"
+152-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+153            android:theme="@style/Theme.Hidden" >
+153-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\66bb4971c3cf9c91ecf71cb97452a1b5\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+154        </activity>
+155        <activity
+155-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9d7d649a84fa945ec0b1dc05ef97ff30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+156            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+156-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9d7d649a84fa945ec0b1dc05ef97ff30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+157            android:excludeFromRecents="true"
+157-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9d7d649a84fa945ec0b1dc05ef97ff30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+158            android:exported="false"
+158-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9d7d649a84fa945ec0b1dc05ef97ff30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+159            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+159-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9d7d649a84fa945ec0b1dc05ef97ff30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+160        <!--
+161            Service handling Google Sign-In user revocation. For apps that do not integrate with
+162            Google Sign-In, this service will never be started.
+163        -->
+164        <service
+164-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9d7d649a84fa945ec0b1dc05ef97ff30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+165            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+165-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9d7d649a84fa945ec0b1dc05ef97ff30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+166            android:exported="true"
+166-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9d7d649a84fa945ec0b1dc05ef97ff30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+167            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+167-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9d7d649a84fa945ec0b1dc05ef97ff30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+168            android:visibleToInstantApps="true" />
+168-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9d7d649a84fa945ec0b1dc05ef97ff30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+169
+170        <activity
+170-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\57a93a23897ca9e8d2edee97801febc0\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+171            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+171-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\57a93a23897ca9e8d2edee97801febc0\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+172            android:exported="false"
+172-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\57a93a23897ca9e8d2edee97801febc0\transformed\play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+173            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+173-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\57a93a23897ca9e8d2edee97801febc0\transformed\play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+174
+175        <service
+175-->[androidx.room:room-runtime:2.6.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\df3588738eddc3ddb4814ddfffa02ef9\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+176            android:name="androidx.room.MultiInstanceInvalidationService"
+176-->[androidx.room:room-runtime:2.6.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\df3588738eddc3ddb4814ddfffa02ef9\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+177            android:directBootAware="true"
+177-->[androidx.room:room-runtime:2.6.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\df3588738eddc3ddb4814ddfffa02ef9\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+178            android:exported="false" />
+178-->[androidx.room:room-runtime:2.6.1] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\df3588738eddc3ddb4814ddfffa02ef9\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+179
+180        <provider
+180-->[androidx.emoji2:emoji2:1.2.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\7e18b525574690df917cea8d94152a20\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+181            android:name="androidx.startup.InitializationProvider"
+181-->[androidx.emoji2:emoji2:1.2.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\7e18b525574690df917cea8d94152a20\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+182            android:authorities="com.SecureShare.androidx-startup"
+182-->[androidx.emoji2:emoji2:1.2.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\7e18b525574690df917cea8d94152a20\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+183            android:exported="false" >
+183-->[androidx.emoji2:emoji2:1.2.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\7e18b525574690df917cea8d94152a20\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+184            <meta-data
+184-->[androidx.emoji2:emoji2:1.2.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\7e18b525574690df917cea8d94152a20\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+185                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+185-->[androidx.emoji2:emoji2:1.2.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\7e18b525574690df917cea8d94152a20\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+186                android:value="androidx.startup" />
+186-->[androidx.emoji2:emoji2:1.2.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\7e18b525574690df917cea8d94152a20\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+187            <meta-data
+187-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\f66645d03f13ecff7031de4d50d6f59a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+188                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+188-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\f66645d03f13ecff7031de4d50d6f59a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+189                android:value="androidx.startup" />
+189-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\f66645d03f13ecff7031de4d50d6f59a\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+190            <meta-data
+190-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+191                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+191-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+192                android:value="androidx.startup" />
+192-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+193        </provider>
+194
+195        <uses-library
+195-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9712746f526654c4b173b3d4d2af581a\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:23:9-25:40
+196            android:name="android.ext.adservices"
+196-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9712746f526654c4b173b3d4d2af581a\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:24:13-50
+197            android:required="false" />
+197-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\9712746f526654c4b173b3d4d2af581a\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:25:13-37
+198
+199        <meta-data
+199-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\3e0f4006f858a672fb1707a2285f2b4c\transformed\play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+200            android:name="com.google.android.gms.version"
+200-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\3e0f4006f858a672fb1707a2285f2b4c\transformed\play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+201            android:value="@integer/google_play_services_version" />
+201-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\3e0f4006f858a672fb1707a2285f2b4c\transformed\play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+202
+203        <receiver
+203-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+204            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+204-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+205            android:directBootAware="false"
+205-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+206            android:enabled="true"
+206-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+207            android:exported="true"
+207-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+208            android:permission="android.permission.DUMP" >
+208-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+209            <intent-filter>
+209-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+210                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+210-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+210-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+211            </intent-filter>
+212            <intent-filter>
+212-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+213                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+213-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+213-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+214            </intent-filter>
+215            <intent-filter>
+215-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+216                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+216-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+216-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+217            </intent-filter>
+218            <intent-filter>
+218-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+219                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+219-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+219-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\divya\.gradle\caches\9.0-milestone-1\transforms\4edce40f3ebf495531c8947ad3139f0a\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+220            </intent-filter>
+221        </receiver>
+222    </application>
+223
+224</manifest>

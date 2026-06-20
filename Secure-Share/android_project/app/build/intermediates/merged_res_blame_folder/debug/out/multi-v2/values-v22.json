@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.SecureShare.app-mergeDebugResources-49:/values-v22/values-v22.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\divya\\.gradle\\caches\\9.0-milestone-1\\transforms\\e5b254c7b57639e2a2844f7ec1873404\\transformed\\appcompat-1.6.1\\res\\values-v22\\values-v22.xml",
+                    "from": {
+                        "startLines": "2,3,4,9",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,130,217,487",
+                        "endLines": "2,3,8,13",
+                        "endColumns": "74,86,12,12",
+                        "endOffsets": "125,212,482,764"
+                    }
+                }
+            ]
+        }
+    ]
+}

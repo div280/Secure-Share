@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "870259531602",
+    "project_id": "share-7f65c",
+    "storage_bucket": "share-7f65c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:870259531602:android:e02bbe2eb1ad7f8050a48b",
+        "android_client_info": {
+          "package_name": "com.SecureShare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmd0oclJWcUC3903q8EqyC7atbau1JxlE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
